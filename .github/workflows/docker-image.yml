@@ -31,7 +31,7 @@ jobs:
         password: ${{ secrets.DOCKERHUB_PASSWORD }}
 
     - name: Build and push
-      uses: docker/build-push-action@v2.7.0
+      uses: docker/build-push-action@v7.1.0
       with:
         context: ./${{ matrix.versions }}/${{ matrix.distro }}
         file: ./${{ matrix.versions }}/${{ matrix.distro }}/Dockerfile
@@ -42,7 +42,7 @@ jobs:
           ${{ env.repo }}:${{ matrix.versions }}-${{ matrix.distro }}
 
     - name: Build and push, ONBUILD image
-      uses: docker/build-push-action@v2.7.0
+      uses: docker/build-push-action@v7.1.0
       with:
         context: ./${{ matrix.versions }}/${{ matrix.distro }}
         file: ./${{ matrix.versions }}/${{ matrix.distro }}/Dockerfile.onbuild
@@ -82,7 +82,7 @@ jobs:
         password: ${{ secrets.DOCKERHUB_PASSWORD }}
 
     - name: Build and push
-      uses: docker/build-push-action@v2.7.0
+      uses: docker/build-push-action@v7.1.0
       with:
         context: ./${{ matrix.versions }}/alpine
         file: ./${{ matrix.versions }}/alpine/Dockerfile
@@ -93,7 +93,7 @@ jobs:
           ${{ env.repo }}:${{ matrix.versions }}
 
     - name: Build and push, ONBUILD image
-      uses: docker/build-push-action@v2.7.0
+      uses: docker/build-push-action@v7.1.0
       with:
         context: ./${{ matrix.versions }}/alpine
         file: ./${{ matrix.versions }}/alpine/Dockerfile.onbuild
