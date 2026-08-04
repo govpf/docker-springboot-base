@@ -1,5 +1,8 @@
 FROM govpf/openjdk:11-jre-debian
 
+LABEL govpf.category="framework"
+LABEL govpf.fromimage="govpf/openjdk:11-jre-debian"
+
 ARG app_name=MY_APP
 ENV app_name=$app_name
 ENV WORKSPACE /opt/app
