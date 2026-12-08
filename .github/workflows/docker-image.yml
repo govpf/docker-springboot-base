@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        versions: [11-jre, 17-jre]
+        versions: [11-jre, 17-jre, 21-jre]
         distro: [alpine, debian]
     env:
       repo: "govpf/springboot-base"
