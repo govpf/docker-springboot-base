@@ -1,7 +1,7 @@
 FROM govpf/openjdk:21-jre-alpine
 
 LABEL govpf.category="framework"
-LABEL govpf.fromimage="govpf/openjdk:é1-jre-alpine"
+LABEL govpf.fromimage="govpf/openjdk:21-jre-alpine"
 
 ARG app_name=MY_APP
 ENV app_name=$app_name
